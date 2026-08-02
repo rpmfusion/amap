@@ -1,6 +1,6 @@
 Name:           amap
 Version:        5.4
-Release:        24%{?dist}
+Release:        25%{?dist}
 Summary:        Network tool for application protocol detection
 License:        AMAP License
 #License        AMAP non-commercial rules added to GPLv2
@@ -52,6 +52,9 @@ on the TCP/UDP port they are being bound to.
 %{_datadir}/%{name}/
 
 %changelog
+* Sun Aug 02 2026 RPM Fusion Release Engineering <leigh123linux@rpmfusion.org> - 5.4-25
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_45_Mass_Rebuild
+
 * Wed Apr 15 2026 Nicolas Chauvet <kwizart@gmail.com> - 5.4-24
 - Rebuilt for pcre
 
